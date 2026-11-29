@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "message": "어제 주문한 상품 아직 출발 안 했나요? 언제 도착하는지 알고 싶어요.",
+    "expected_route": "shipping"
+  },
+  {
+    "id": 2,
+    "message": "상품을 받았는데 생각했던 거랑 달라요. 반품하고 환불받고 싶습니다.",
+    "expected_route": "refund"
+  },
+  {
+    "id": 3,
+    "message": "카드 결제를 두 번 한 것처럼 보여요. 49,000원이 두 번 찍혔어요.",
+    "expected_route": "payment"
+  },
+  {
+    "id": 4,
+    "message": "로그인하면 계속 흰 화면만 나오고 앱을 사용할 수 없습니다.",
+    "expected_route": "technical"
+  },
+  {
+    "id": 5,
+    "message": "배송 완료라고 뜨는데 문 앞에 택배가 없습니다.",
+    "expected_route": "shipping"
+  },
+  {
+    "id": 6,
+    "message": "주문 취소했는데 아직 카드 취소가 안 됐어요.",
+    "expected_route": "payment"
+  },
+  {
+    "id": 7,
+    "message": "받은 옷 사이즈가 안 맞아서 돌려보내려고 합니다.",
+    "expected_route": "refund"
+  },
+  {
+    "id": 8,
+    "message": "비밀번호 재설정 링크를 눌렀는데 오류가 납니다.",
+    "expected_route": "technical"
+  },
+  {
+    "id": 9,
+    "message": "오늘 출고 예정이라고 했는데 송장번호가 아직 없어요.",
+    "expected_route": "shipping"
+  },
+  {
+    "id": 10,
+    "message": "무료 체험인 줄 알았는데 결제가 됐습니다. 결제 내역을 확인하고 싶어요.",
+    "expected_route": "payment"
+  },
+  {
+    "id": 11,
+    "message": "상품에 하자가 있어서 교환 말고 돈으로 돌려받고 싶어요.",
+    "expected_route": "refund"
+  },
+  {
+    "id": 12,
+    "message": "업데이트 이후 알림 설정 화면에서 저장 버튼이 먹지 않습니다.",
+    "expected_route": "technical"
+  }
+]
