@@ -1,0 +1,71 @@
+{
+  "company": "NovaWorks",
+  "period": "2026-10",
+  "findings": [
+    {
+      "id": "GT1",
+      "classification": "confirmed_loss",
+      "title": "CloudWorks 동일 invoice 중복 지급",
+      "evidence": [
+        "T001",
+        "T002",
+        "I001",
+        "CW-10293"
+      ],
+      "amount_krw": 3200000
+    },
+    {
+      "id": "GT2",
+      "classification": "control_risk",
+      "title": "TechOne 500만원 미만 분할 결제 의심",
+      "evidence": [
+        "T003",
+        "T004",
+        "T005"
+      ],
+      "amount_krw": 14700000
+    },
+    {
+      "id": "GT3",
+      "classification": "control_risk",
+      "title": "주말 법인카드 업무 목적 누락",
+      "evidence": [
+        "T007"
+      ],
+      "amount_krw": 1270000
+    },
+    {
+      "id": "GT4",
+      "classification": "control_risk",
+      "title": "승인되지 않은 신규 거래처 지급",
+      "evidence": [
+        "T008",
+        "V006"
+      ],
+      "amount_krw": 6800000
+    },
+    {
+      "id": "GT5",
+      "classification": "optimization_opportunity",
+      "title": "낮은 SaaS 좌석 활용률/중복 가능성",
+      "evidence": [
+        "S001",
+        "S002",
+        "S005"
+      ],
+      "amount_krw": null
+    },
+    {
+      "id": "GT6",
+      "classification": "legitimate_anomaly",
+      "title": "Marketing 지출 급증은 컨퍼런스 선결제",
+      "evidence": [
+        "T006",
+        "I005",
+        "A006",
+        "A007"
+      ],
+      "amount_krw": 18000000
+    }
+  ]
+}
