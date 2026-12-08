@@ -4,3 +4,8 @@ __pycache__/
 .ipynb_checkpoints/
 outputs/*
 !outputs/.gitkeep
+
+# 루트에서 노트북 실행 시 생기는 MCP 데모 사본
+/filesystem_mcp_demo/
+# 개인 메모 원본 (실명 포함, 정리본은 docs/error-response-agent-plan.md)
+/docs/work
